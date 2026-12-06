@@ -80,7 +80,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        java: [17, 21, 25, 26, 27]
+        java: [17, 21, 25]
 
     concurrency:
       group: docker-release-${{ needs.prepare.outputs.version }}-java-${{ matrix.java }}
